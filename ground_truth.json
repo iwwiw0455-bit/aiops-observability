@@ -1,0 +1,6 @@
+{
+  "anomaly_start_iso": "2026-03-10T22:34:40.018521+00:00",
+  "anomaly_end_iso": "2026-03-10T22:36:40.018521+00:00",
+  "anomaly_type": "latency_spike",
+  "expected_behavior": "Increased /api/slow?hard=1 requests causing latency spike and TIMEOUT_ERROR growth."
+}

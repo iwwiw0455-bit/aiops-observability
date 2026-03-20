@@ -10,5 +10,4 @@ Route::get('/error', [TestController::class, 'error'])->name('api.error');
 Route::get('/random', [TestController::class, 'random'])->name('api.random');
 Route::get('/db', [TestController::class, 'db'])->name('api.db');
 Route::post('/validate', [TestController::class, 'validatePayload'])->name('api.validate');
-
-Route::get('/metrics', [MetricsController::class, 'index'])->name('metrics');
+Route::get('/metrics', [MetricsController::class, 'index']);
